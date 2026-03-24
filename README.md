@@ -1,0 +1,1 @@
+# JS-practice-task-map-forEach-
